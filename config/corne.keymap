@@ -65,9 +65,9 @@
 
         window_lower {
             bindings = <
-&kp F11  &kp F1        &kp F2  &kp F3  &kp F4  &kp F5     &kp HOME       &none             &kp UP              &none      &kp PG_UP  &trans
-&kp F12  &kp F6        &kp F7  &kp F8  &kp F9  &kp F10    &kp END        &kp LEFT          &kp DOWN            &kp RIGHT  &kp PG_DN  &trans
-&trans   &kp LS(LALT)  &none   &none   &none   &none      &kp RG(SPACE)  &kp LS(LA(MINUS))  &&kp LS(LA(PLUS))  &none      &kp PSCRN  &trans
+&kp F11  &kp F1        &kp F2  &kp F3  &kp F4  &kp F5     &kp HOME       &none              &kp UP              &none      &kp PG_UP  &trans
+&kp F12  &kp F6        &kp F7  &kp F8  &kp F9  &kp F10    &kp END        &kp LEFT           &kp DOWN            &kp RIGHT  &kp PG_DN  &trans
+&trans   &kp LS(LALT)  &none   &none   &none   &none      &kp RG(SPACE)  &kp LS(LA(MINUS))  &kp LS(LA(PLUS))  &none      &kp PSCRN  &trans
                                &trans  &trans  &trans     &trans         &trans    &trans
             >;
         };
